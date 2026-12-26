@@ -120,6 +120,28 @@ flutter test
 - GitHub repository
 
 ## Design Prototype
+## Application Screenshots
+
+### Wallet Dashboard
+![Wallet Dashboard](FINAL_SUBMISSION/Wallet_screenshot.png)
+
+### Rewards Activity
+![Rewards Activity](FINAL_SUBMISSION/Reward%20Activity_screenshot.png)
+
+### Rewards
+![Rewards](FINAL_SUBMISSION/Rewards_screenshot.png)
+
+### Membership
+![Membership](FINAL_SUBMISSION/Membership_screenshot.png)
+
+### Withdrawal
+![Withdrawal](FINAL_SUBMISSION/Withdrawal_screenshot.png)
+
+### Invite Friends
+![Invite Friends](FINAL_SUBMISSION/Invite_screenshot.png)
+
+### Profile
+![Profile](FINAL_SUBMISSION/Profile_screenshot.png)
 
 The European Pay mobile app redesign was planned and designed using Figma.
 
