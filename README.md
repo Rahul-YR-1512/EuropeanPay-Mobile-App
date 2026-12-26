@@ -121,7 +121,9 @@ flutter test
 
 ## Design Prototype
 
-Figma prototype: **Coming soon**
+The European Pay mobile app redesign was planned and designed using Figma.
+
+**Figma Design:** [View European Pay – Premium Loyalty Wallet](https://www.figma.com/design/yNKcsOzpw8iBTfQG8Tkdgs/Untitled?node-id=0-1&t=2nwe8siR5nPc5F06-1)
 
 ## Disclaimer
 
